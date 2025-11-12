@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.env
+
+# Modelos y artefactos
+/models/
+*.h5
+*.joblib
+/mlruns/
+
+# IDEs
+.vscode/
+.idea/
+
+# Docker
+*.pid
+*.sock
+*.log
+
+# Otros
+*.DS_Store
