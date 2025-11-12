@@ -2,21 +2,25 @@ version: "3.9"
 
 services:
   llm-connector:
-    build: ../llm-connector
+    image: llm-connector:latest
     ports:
       - "8000:8000"
 
   sklearn-model:
-    build: ../sklearn-model
+    image: sklearn-model:latest
     ports:
       - "8001:8000"
 
   cnn-image:
-    build: ../cnn-image
+    image: cnn-image:latest
     ports:
       - "8002:8000"
 
   gradio-frontend:
-    build: ../gradio-frontend
+    image: gradio-frontend:latest
     ports:
       - "7860:7860"
+    depends_on:
+      - llm-connector
+      - sklearn-model
+      - cnn-image
