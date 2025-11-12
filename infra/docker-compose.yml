@@ -1,0 +1,22 @@
+version: "3.9"
+
+services:
+  llm-connector:
+    build: ../llm-connector
+    ports:
+      - "8000:8000"
+
+  sklearn-model:
+    build: ../sklearn-model
+    ports:
+      - "8001:8000"
+
+  cnn-image:
+    build: ../cnn-image
+    ports:
+      - "8002:8000"
+
+  gradio-frontend:
+    build: ../gradio-frontend
+    ports:
+      - "7860:7860"
